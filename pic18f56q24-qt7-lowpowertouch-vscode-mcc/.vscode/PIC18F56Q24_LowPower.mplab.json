@@ -1,0 +1,86 @@
+{
+    "version": "1.9",
+    "configurations": [
+        {
+            "name": "default",
+            "id": "",
+            "device": "PIC18F56Q24",
+            "imagePath": "./out/PIC18F56Q24_LowPower/default.elf",
+            "toolProperties": "default-tool-base",
+            "tool": "PKOB nano",
+            "packs": [
+                {
+                    "name": "PIC18F-Q_DFP",
+                    "vendor": "Microchip",
+                    "version": "1.30.487"
+                }
+            ],
+            "fileSet": "default",
+            "toolchain": "default-XC8"
+        }
+    ],
+    "propertyGroups": [
+        {
+            "name": "default-XC8",
+            "type": "toolchain",
+            "provider": "microchip.toolchains:xc8@3.10",
+            "properties": {
+                "compiler.isolate-each-function": true,
+                "compiler.optimization-level": "-O1",
+                "compiler.place-data-into-section": true,
+                "linker.heap-size": "0",
+                "linker.remove-unused-sections": true,
+                "compiler++.isolate-each-function": true,
+                "compiler++.optimization-level": "-O1",
+                "HI-TECH-COMP.optimization-level": "-Os"
+            }
+        },
+        {
+            "name": "default-tool-base",
+            "type": "tool",
+            "properties": {
+                "poweroptions.powerenable": true,
+                "voltagevalue": "3.3"
+            }
+        }
+    ],
+    "fileSets": [
+        {
+            "name": "default",
+            "files": [
+                {
+                    "include": "**/*",
+                    "exclude": "**/@(build|_build|out|cmake|.vscode)/**/*"
+                },
+                "My_MCC_Config/mcc/mcc_generated_files/system/clock.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/clock.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/interrupt.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/interrupt.h",
+                "My_MCC_Config/mcc/mcc_generated_files/timer/timer_interface.h",
+                "My_MCC_Config/mcc/mcc_generated_files/timer/src/tmr2.c",
+                "My_MCC_Config/mcc/mcc_generated_files/timer/tmr2.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/system.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/system.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/config_bits.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/config_bits.h",
+                "My_MCC_Config/mcc/main.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/pins.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/pins.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/mtouch_button.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/mtouch.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/mtouch_button.c",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/mtouch_config.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/example/touch_example.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/mtouch.c",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/mtouch_sensor.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/mtouch_sensor.c",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/example/touch_example.c",
+                "My_MCC_Config/mcc/mcc_generated_files/adc/src/adc.c",
+                "My_MCC_Config/mcc/mcc_generated_files/adc/adc.h",
+                "My_MCC_Config/mcc/mcc_generated_files/adc/adc_types.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/mvio/vddio2.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/mvio/vddio2.c"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+{
+    "metaDataVersion": "1.0.0",
+    "category": "com.microchip.ide.project",
+    "content": {
+        "metaDataVersion": "1.3.0",
+        "name": "com.microchip.mcu.vscode.project.pic18f56q24-qt7-lowpowertouch-vscode-mcc",
+        "version": "1.0.0",
+        "displayName": "Low power touch using PIC18F56Q24 Microcontroller with QT7 Xpro",
+        "projectName": "pic18f56q24-qt7-lowpowertouch-vscode-mcc",
+        "shortDescription": "This example demonstrates how to create a low power touch application with PIC18F56Q24 using melody in visual studio code.",
+        "ide": [
+            {
+                "name": "MPLAB-VSCODE",
+                "semverRange": ">=1.2.5"
+            }
+        ],
+        "compiler": [
+            {
+                "name": "XC8",
+                "semverRange": "^3.10.0"
+            }
+        ],
+        "dfp": {
+            "name": "PIC18F-Q_DFP",
+            "semverRange": "^1.30.487"
+        },
+        "configurator": {
+            "name": "MCC",
+            "semverRange": ">=0.1.6"
+        },
+        "device": [
+            {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.contentRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "category": "com.microchip.device",
+                    "name": "PIC18F56Q24",
+                    "versionRange": "*"
+                }
+            }
+        ],
+        "author": "Jashwanth Kumar B",
+        "peripherals": ["ADC", "TMR2"],
+        "keywords": [
+            "Melody",
+            "Low Power",
+            "Touch",
+            "Self Capacitance"
+        ],
+        "additionalData": {
+            "longDescription": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.fileRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "fileName": "./README.md",
+                    "mimeType": "text/markdown"
+                }
+            }
+        }
+    }
+}
