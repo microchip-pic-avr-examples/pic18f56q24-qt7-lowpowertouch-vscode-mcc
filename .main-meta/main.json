@@ -4,7 +4,7 @@
     "content": {
         "metaDataVersion": "1.3.0",
         "name": "com.microchip.mcu.vscode.project.pic18f56q24-qt7-lowpowertouch-vscode-mcc",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "Low power touch using PIC18F56Q24 Microcontroller with QT7 Xpro",
         "projectName": "pic18f56q24-qt7-lowpowertouch-vscode-mcc",
         "shortDescription": "This example demonstrates how to create a low power touch application with PIC18F56Q24 using melody in visual studio code.",

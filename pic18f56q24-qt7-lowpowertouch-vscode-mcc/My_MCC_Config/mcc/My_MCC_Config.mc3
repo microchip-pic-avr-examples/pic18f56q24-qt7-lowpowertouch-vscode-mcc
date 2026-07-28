@@ -36,7 +36,7 @@
       <package packageName="@mchp-mcc/timer" version="1.2.4" contentType="MELODY">
          <modules class="java.util.ArrayList"/>
       </package>
-      <package packageName="@mchp-mcc/touch-library" version="4.5.0-dev6" contentType="MELODY">
+      <package packageName="@mchp-mcc/touch-library" version="4.5.0" contentType="MELODY">
          <modules class="java.util.ArrayList"/>
       </package>
    </usedPackages>
